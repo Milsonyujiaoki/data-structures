@@ -52,7 +52,7 @@ int main(void) {
     desenha_piramide3d(janela, piramide3d, 0xEEEE00); 
 
     // 3. A ESFERA 
-    t_ponto3d pos_esfera = {195.0f, 180.0f, 260.0f};
+    t_ponto3d pos_esfera = {195.0f, -180.0f, 260.0f};
     t_esfera* esfera3d = esfera_cria(pos_esfera, 65.0f);
     desenha_esfera3d(janela, esfera3d, 0x00DFFF); 
 
